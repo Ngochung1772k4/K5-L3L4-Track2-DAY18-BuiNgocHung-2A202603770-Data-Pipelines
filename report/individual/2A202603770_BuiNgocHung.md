@@ -6,7 +6,7 @@
 - MSSV: 2A202603770
 - Lớp: L3L4
 - Repo bài nộp: `K5-L3L4-Track2-DAY18-BuiNgocHung-2A202603770-Data-Pipelines`
-- Commit được nộp: _(điền hash commit cuối cùng sau khi push)_
+- Commit được nộp: `4f95c48` (code, log và báo cáo); commit sau đó chỉ điền mã commit này vào báo cáo.
 - Môi trường: Python 3.13 (venv `.venv`), Windows 11 (10.0.26200), pytest 8.4.2 (theo `lab/config/requirements.txt`). Không dùng Docker, không API key.
 
 ## 2. Tóm tắt cách làm
